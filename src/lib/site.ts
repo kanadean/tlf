@@ -116,6 +116,15 @@ export const SITE = {
       href: null,
       scale: 1.5, // compact emblem: larger so the wordmark reads
     },
+    {
+      name: "India Post",
+      role: "Communication Partner",
+      logo: "/images/logos/india-post.png", // supplied on black; background made transparent
+      width: 358,
+      height: 236,
+      href: null,
+      scale: 1.5,
+    },
   ],
 } as const;
 
