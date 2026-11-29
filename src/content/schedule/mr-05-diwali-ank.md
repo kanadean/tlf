@@ -4,8 +4,7 @@ day: 3
 timeStart: "4:10 PM"
 timeEnd: "4:55 PM"
 primaryLanguage: "marathi"
-speakers: ["monika-gajendragadkar"]
-panelists: ["ashok-kothawale"]
+speakers: ["monika-gajendragadkar", "ashok-kothawale"] # panelists merged into speakers (30 Nov)
 moderators: ["pranjana-jambhekar"]
 ---
 

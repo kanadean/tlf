@@ -59,7 +59,7 @@ timeEnd: "12:15 PM"              # optional — requires timeStart
 venue: "Stage name"              # optional, free text — stage names not yet decided
 primaryLanguage: "marathi"       # required for talks — marathi, hindi, english, hinglish, multilingual
 speakers: ["girish-kuber"]       # guests; slugs of speaker files — a talk needs at least one
-panelists: []                    # optional — co-panelists
+panelists: []                    # optional — co-panelists; not used: since 30 Nov every guest except the moderator is listed under speakers
 moderators: ["arun-shevate"]     # optional
 moderatorTBA: false              # optional — true shows "moderator to be announced" (sheet says YTD)
 moderatorLabel: "संवादक"           # optional — replaces "Moderator" / "in conversation with" (used for Swanand Kirkire's Hindi session)

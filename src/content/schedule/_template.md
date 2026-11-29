@@ -10,7 +10,7 @@ venue: "Stage name" # optional until venues are finalised
 primaryLanguage: "english" # required for talks — marathi, hindi, english or multilingual
 speakers: # guests — slugs of files in src/content/speakers/ (a talk needs at least one)
   - "speaker-slug"
-panelists: [] # optional — co-panelists
+panelists: [] # optional — not used: the festival lists every guest except the moderator as a Speaker (30 Nov)
 moderators: [] # optional
 award: "TLF-2026 Lifetime Achievement Award – Name" # optional — shown highlighted
 highlight: "Book launch - 'Title' by Author" # optional — shown highlighted with a book icon
