@@ -1,6 +1,7 @@
 ---
 name: "Arti Dwarkadas"
 order: 20
+designation: "Author and Advertising Professional"
 language: ["english"]
 photo: "/images/speakers/arti-dwarkadas.jpg"
 books: [] # TBD
