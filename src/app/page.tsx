@@ -1,3 +1,4 @@
+import { EkChitthiSection } from "@/components/EkChitthiSection";
 import { Hero } from "@/components/Hero";
 import { LineupGrid } from "@/components/LineupGrid";
 import { RegistrationSection } from "@/components/RegistrationSection";
@@ -38,6 +39,8 @@ export default function Home() {
           />
         </div>
       </section>
+
+      <EkChitthiSection />
 
       <section
         id="schedule"

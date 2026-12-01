@@ -28,7 +28,7 @@ export default function InTheNewsPage() {
         <ul className="gap-10 sm:columns-2 lg:columns-3">
           {CLIPPINGS.map((c) => (
             <li key={c.slug} className="mb-12 break-inside-avoid">
-              <article aria-labelledby={`${c.slug}-title`}>
+              <article id={c.slug} aria-labelledby={`${c.slug}-title`} className="scroll-mt-24">
                 <a
                   href={c.image.src}
                   target="_blank"
