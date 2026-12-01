@@ -129,16 +129,23 @@ export const SITE = {
 } as const;
 
 // Home sections are linked as "/#id" so the nav also works from other pages
-export type NavLink = { href: string; label: string; external?: boolean };
+export type NavLink = {
+  href: string;
+  label: string;
+  external?: boolean;
+  /** Folded under "More" in the top menu (desktop dropdown; a group in the mobile menu). */
+  more?: boolean;
+};
 
 export const NAV_LINKS: readonly NavLink[] = [
   { href: "/#lineup", label: "Lineup" },
   { href: "/#schedule", label: "Schedule" },
-  { href: "/competitions", label: "Competitions" },
-  { href: "/galleries", label: "Galleries" },
   { href: "/#venues", label: "Venues" },
   { href: "/#registration", label: "Registration" },
   { href: "/about", label: "About" },
+  { href: "/competitions", label: "Competitions", more: true },
+  { href: "/galleries", label: "Galleries", more: true },
+  { href: "/in-the-news", label: "In the News", more: true },
   // Archived site of the previous edition; opens in a new tab
   { href: "https://tlf2025.thanelitfest.in", label: "TLF-2025", external: true },
 ];
