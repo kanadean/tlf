@@ -33,7 +33,10 @@ export function Hero() {
       {/* Double-ruled frame, like the border of a printed title page */}
       <div className="mx-auto max-w-6xl border border-ink bg-paper p-1.5 shadow-[8px_8px_0_var(--color-blush)]">
         <div className="relative border border-ink/40 px-5 py-10 sm:px-12 sm:py-16">
-          <KeywordCloud className="top-[50%] right-[3%] h-[16%] w-[38%]" />
+          {/* Fixed offset (not %) so content added below the CTAs can't push the cloud onto
+              the info blocks: on xl the title area is a constant height — the free band
+              between the logo (474px) and the info blocks (718px) holds the 192px cloud */}
+          <KeywordCloud className="top-[31.25rem] right-[3%] h-48 w-[38%]" />
 
           <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-rule pb-4 text-xs tracking-[0.3em] uppercase">
             <span className="text-sindoor">{SITE.edition}</span>
