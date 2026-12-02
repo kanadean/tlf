@@ -2,6 +2,7 @@ import Image from "next/image";
 import { ArrowRight, CalendarDays, MapPin, Ticket } from "lucide-react";
 import { SITE } from "@/lib/site";
 import { KeywordCloud } from "./KeywordCloud";
+import { SupporterFrame } from "./SupporterFrame";
 import { Ornament } from "./Ornament";
 
 /**
@@ -135,17 +136,7 @@ export function Hero() {
               className="mt-12 flex flex-col items-center border-t border-rule pt-8 text-center motion-safe:animate-fade-in sm:mt-14"
               style={{ animationDelay: "1.8s" }}
             >
-              <p className="font-display text-base tracking-wide text-ink-muted italic sm:text-lg">
-                {SITE.heroSupporter.label}
-              </p>
-              <Image
-                src={SITE.heroSupporter.logo}
-                alt={SITE.heroSupporter.name}
-                width={SITE.heroSupporter.width}
-                height={SITE.heroSupporter.height}
-                sizes="(min-width: 640px) 180px, 150px"
-                className="mt-4 h-auto w-[150px] sm:w-[180px]"
-              />
+              <SupporterFrame supporter={SITE.heroSupporter} logoWidth={160} />
             </div>
           )}
         </div>

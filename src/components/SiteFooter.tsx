@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { SITE } from "@/lib/site";
+import { SupporterFrame } from "./SupporterFrame";
 
 type Logo = {
   name: string;
@@ -71,20 +72,15 @@ export function SiteFooter() {
             </div>
             {/* Same supporter as the hero's foot: large, between double gold rules, centred from md */}
             {SITE.heroSupporter && (
-              <div className="flex flex-col items-start border-y-4 border-double border-gold py-8 md:items-center md:py-10">
-                <h2 className="text-xs tracking-[0.3em] text-gold-deep uppercase">
-                  {SITE.heroSupporter.label}
-                </h2>
-                <Image
-                  src={SITE.heroSupporter.logo}
-                  alt={SITE.heroSupporter.name}
-                  width={Math.round((SITE.heroSupporter.width / SITE.heroSupporter.height) * 96)}
-                  height={96}
-                  className="mt-5 h-20 w-auto sm:h-24"
-                />
+              <div className="flex flex-col items-start border-y-4 border-double border-gold py-10 md:items-center md:py-12">
+                <SupporterFrame supporter={SITE.heroSupporter} logoWidth={150} as="h2" />
               </div>
             )}
-            <LogoRow title="Also supported by" logos={SITE.sponsors} />
+            {/* Two separate categories, sharing a row from md */}
+            <div className="grid gap-12 md:grid-cols-2 md:gap-16">
+              <LogoRow title="Sponsored by" logos={SITE.sponsors} />
+              <LogoRow title="Also supported by" logos={SITE.supporters} />
+            </div>
             <LogoRow title="Event Partners" logos={SITE.partners} />
           </div>
 
