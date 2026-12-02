@@ -84,11 +84,7 @@ export function SiteFooter() {
                 />
               </div>
             )}
-            <LogoRow
-              title="Sponsored by"
-              logos={SITE.sponsors}
-              note="More sponsors to be announced."
-            />
+            <LogoRow title="Also supported by" logos={SITE.sponsors} />
             <LogoRow title="Event Partners" logos={SITE.partners} />
           </div>
 

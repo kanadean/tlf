@@ -79,7 +79,7 @@ export const SITE = {
     height: number;
     href: string | null;
   } | null,
-  /** "Sponsored by" row. */
+  /** "Also supported by" row (was "Sponsored by" until 2 Dec). */
   sponsors: [
     {
       name: "Fortress",
@@ -87,6 +87,14 @@ export const SITE = {
       width: 840,
       height: 190,
       href: null,
+    },
+    {
+      name: "TJSB Sahakari Bank",
+      logo: "/images/logos/tjsb.png", // supplied on black; background made transparent
+      width: 900,
+      height: 333,
+      href: null,
+      scale: 1.25, // keeps the tagline readable
     },
   ],
   /** "Event Partners" row (was "Supported by" until 28 Nov), each captioned with its role. */
