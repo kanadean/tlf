@@ -1,6 +1,7 @@
 import type { ResolvedSession } from "@/lib/markdown";
 import { textLang } from "@/lib/languages";
 import { KIND_LABEL } from "@/lib/programme";
+import { SpeakerPortrait } from "./SpeakerPortrait";
 import { TimeRange } from "./TimeRange";
 
 type Props = { item: ResolvedSession };
@@ -10,6 +11,8 @@ type Props = { item: ResolvedSession };
  * Set quieter than a session card and not clickable; any summary shows inline.
  */
 export function InterludeRow({ item }: Props) {
+  // Readers/performers with a photo, as small round thumbnails like the session cards
+  const withPhotos = item.speakers.filter((p) => p.photo);
   return (
     <div className="grid gap-x-8 gap-y-1 border-b border-rule bg-paper/70 py-3 sm:grid-cols-[8rem_1fr] sm:px-3">
       <p className="font-display text-base text-ink-muted">
@@ -27,6 +30,19 @@ export function InterludeRow({ item }: Props) {
             {KIND_LABEL[item.kind]}
           </span>
         </p>
+        {withPhotos.length > 0 && (
+          <ul className="mt-2 flex -space-x-2" aria-hidden="true">
+            {withPhotos.map((person) => (
+              <li key={person.slug}>
+                <SpeakerPortrait
+                  speaker={person}
+                  sizes="32px"
+                  className="size-8 rounded-full text-[0.4rem] ring-2 ring-paper"
+                />
+              </li>
+            ))}
+          </ul>
+        )}
         {item.summaryHtml && (
           <div
             className="prose-tlf text-sm text-ink-muted"
