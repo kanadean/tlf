@@ -1,4 +1,5 @@
 import type { ResolvedSession } from "@/lib/markdown";
+import { textLang } from "@/lib/languages";
 import { KIND_LABEL } from "@/lib/programme";
 import { TimeRange } from "./TimeRange";
 
@@ -16,7 +17,12 @@ export function InterludeRow({ item }: Props) {
       </p>
       <div>
         <p className="flex flex-wrap items-baseline gap-x-3">
-          <span className="font-display text-lg italic">{item.title}</span>
+          <span
+            lang={item.primaryLanguage ? textLang(item.title, item.primaryLanguage) : undefined}
+            className="font-display text-lg italic [&:lang(hi)]:font-deva-display [&:lang(hi)]:not-italic [&:lang(mr)]:font-deva-display [&:lang(mr)]:not-italic"
+          >
+            {item.title}
+          </span>
           <span className="text-xs tracking-[0.25em] text-gold-deep uppercase">
             {KIND_LABEL[item.kind]}
           </span>
