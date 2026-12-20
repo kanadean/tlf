@@ -65,9 +65,11 @@ export const CLIPPINGS: Clipping[] = [
   {
     slug: "ranangan-abhiwachan",
     phase: "before",
+    ...MT,
     headline: "अभिवाचनातून ‘रणांगण’ पुन्हा रंगमंचावर",
     lang: "mr",
     english: "‘Ranangan’ returns to the stage as a dramatised reading",
+    date: "3rd December 2026",
     image: { src: "/images/press/ranangan-abhiwachan.jpg", width: 1456, height: 656 },
   },
   {
