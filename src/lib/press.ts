@@ -1,6 +1,6 @@
-// Press coverage of TLF-2026 (clippings in ContentReference/Press Coverage/ — first three supplied
-// 30 Nov 2026, the rest 19 Dec 2026; exact duplicates and a second copy of the Maharashtra Times
-// Shanta Gokhale report were left out). Headlines are transcribed from the clippings; the English
+// Press coverage of TLF-2026 (clippings in ContentReference/Press Coverage/, named
+// <Paper>-<YYYY-MM-DD>-<topic>.jpeg — first three supplied 30 Nov 2026, the rest 19 Dec 2026; the
+// "-date-stamped" copy of the Maharashtra Times Shanta Gokhale report is not used). Headlines are transcribed from the clippings; the English
 // line only translates the headline. Dates are shown only where the clipping or its date stamp
 // gives one (the Gangal clipping is stamped "5 डिसेंबर 27" — read as 2026).
 
@@ -34,6 +34,7 @@ export const CLIPPINGS: Clipping[] = [
     headline: "ठाण्यात लिटरेचर फेस्टिव्हल",
     lang: "mr",
     english: "A literature festival in Thane",
+    date: "3rd December 2026",
     image: {
       src: "/images/press/maharashtra-times-literature-festival.jpg",
       width: 1600,
@@ -58,6 +59,7 @@ export const CLIPPINGS: Clipping[] = [
     headline: "पत्रातून साधणार आवडत्या लेखकांशी संवाद",
     lang: "mr",
     english: "Write a letter to your favourite author — ‘Ek Patra, Dil Se…’, with India Post",
+    date: "3rd December 2026",
     image: { src: "/images/press/maharashtra-times-ek-patra-dil-se.jpg", width: 1600, height: 641 },
   },
   {
